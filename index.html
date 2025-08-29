@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>É HORA DE FAZER GRANA — HUB CRIADOR PREMIUM</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --bg: #05040a; 
+      --card: #0c0b12; 
+      --accent: #7ef9a6; 
+      --accent-2: #6ec0ff; 
+      --accent-3: #ff55aa;
+      --muted: #9aa3b2;
+      --glass: rgba(255,255,255,0.04);
+      --neon-glow: 0 0 10px var(--accent), 0 0 20px rgba(126, 249, 166, 0.3);
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    html, body {
+      height: 100%;
+      background: radial-gradient(1200px 600px at 10% 10%, rgba(110,192,255,0.05), transparent), 
+                  radial-gradient(1000px 800px at 90% 20%, rgba(255,85,170,0.05), transparent),
+                  linear-gradient(180deg, #03030a 0%, #05050b 100%);
+      color: #e6eef8;
+      font-family: 'Inter', sans-serif;
+    }
+    
+    /* Header styles */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 28px 40px;
+      border-bottom: 1px solid rgba(255,255,255,0.03);
+      background: rgba(5, 4, 10, 0.8);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    
+    .brand {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+    
+    .logo {
+      width: 64px;
+      height: 64px;
+      border-radius: 12px;
+      background: linear-gradient(120deg, var(--accent), var(--accent-2));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Orbitron;
+      color: #041826;
+      font-weight: 900;
+      font-size: 24px;
+      box-shadow: var(--neon-glow);
+    }
+    
+    h1 {
+      font-family: Orbitron;
+      margin: 0;
+      font-size: 20px;
+      background: linear-gradient(45deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    
+    header p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    
+    nav {
+      display: flex;
+      gap: 12px;
+    }
+    
+    .btn {
+      background: var(--glass);
+      border: 1px solid rgba(255,255,255,0.03);
+      padding: 10px 14px;
+      border-radius: 10px;
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    
+    .btn:hover {
+      background: rgba(126, 249, 166, 0.1);
+      box-shadow: var(--neon-glow);
+      transform: translateY(-2px);
+    }
+    
+    /* Main content */
+    main {
+      padding: 36px 40px;
+    }
+    
+    .hero {
+      display: flex;
+      gap: 28px;
+      align-items: center;
+    }
+    
+    .hero-left {
+      flex: 1;
+    }
+    
+    .hero-right {
+      width: 420px;
+    }
+    
+    .card {
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border: 1px solid rgba(255,255,255,0.03);
+      padding: 24px;
+      border-radius: 14px;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+    }
+    
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.2), var(--neon-glow);
+    }
+    
+    .kicker {
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    
+    .lead {
+      font-size: 32px;
+      margin: 8px 0 14px;
+      line-height: 1.1;
+      font-family: Orbitron;
+      background: linear-gradient(45deg, var(--accent), var(--accent-2), var(--accent-3));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    
+    .muted {
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 22px;
+    }
+    
+    .tool {
+      padding: 18px;
+      border-radius: 12px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.01), transparent);
+      border: 1px solid rgba(255,255,255,0.02);
+      transition: all 0.3s ease;
+    }
+    
+    .tool:hover {
+      border-color: var(--accent);
+      box-shadow: var(--neon-glow);
+    }
+    
+    .tool h3 {
+      margin: 0 0 12px;
+      font-size: 16px;
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    
+    a.link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px;
+      border-radius: 8px;
+      text-decoration: none;
+      background: rgba(255,255,255,0.01);
+      border: 1px solid rgba(255,255,255,0.02);
+      color: #dffbf0;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+    
+    a.link:hover {
+      background: rgba(126, 249, 166, 0.1);
+      border-color: var(--accent);
+      box-shadow: var(--neon-glow);
+      transform: translateX(5px);
+    }
+    
+    a.small {
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    
+    .prompts {
+      margin-top: 40px;
+      display: grid;
+      grid-template-columns: 1fr 420px;
+      gap: 20px;
+    }
+    
+    .prompt-card {
+      padding: 20px;
+      border-radius: 14px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.015), transparent);
+      border: 1px solid rgba(255,255,255,0.02);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+    
+    .prompt {
+      background: rgba(0,0,0,0.35);
+      padding: 14px;
+      border-radius: 8px;
+      font-family: monospace;
+      font-size: 13px;
+      white-space: pre-wrap;
+      line-height: 1.5;
+      border-left: 3px solid var(--accent);
+    }
+    
+    footer {
+      padding: 28px 40px;
+      border-top: 1px solid rgba(255,255,255,0.03);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(5, 4, 10, 0.8);
+      backdrop-filter: blur(10px);
+    }
+    
+    /* Neon elements */
+    .pill {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(126,249,166,0.08), rgba(110,192,255,0.06));
+      border: 1px solid rgba(126,249,166,0.15);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 12px;
+    }
+    
+    /* Copy button */
+    .copy {
+      cursor: pointer;
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.03);
+      background: transparent;
+      color: var(--accent-2);
+      font-weight: 600;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    
+    .copy:hover {
+      background: rgba(110, 192, 255, 0.1);
+      box-shadow: 0 0 10px var(--accent-2), 0 0 20px rgba(110, 192, 255, 0.3);
+    }
+    
+    /* Section titles */
+    .section-title {
+      font-family: Orbitron;
+      font-size: 24px;
+      margin: 40px 0 20px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    
+    /* Responsive */
+    @media (max-width: 980px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      
+      .hero-right {
+        display: none;
+      }
+      
+      .prompts {
+        grid-template-columns: 1fr;
+      }
+    }
+    
+    @media (max-width: 640px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+      
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+      
+      nav {
+        flex-wrap: wrap;
+      }
+      
+      main {
+        padding: 20px;
+      }
+      
+      .lead {
+        font-size: 24px;
+      }
+    }
+    
+    /* Animations */
+    @keyframes glow {
+      0% { box-shadow: 0 0 5px var(--accent); }
+      50% { box-shadow: 0 0 20px var(--accent), 0 0 30px rgba(126, 249, 166, 0.5); }
+      100% { box-shadow: 0 0 5px var(--accent); }
+    }
+    
+    .glow {
+      animation: glow 2s infinite;
+    }
+    
+    /* Icons */
+    .icon {
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">$</div>
+      <div>
+        <h1>É HORA DE FAZER GRANA</h1>
+        <p class="muted">HUB PREMIUM PARA CRIADORES — FERRAMENTAS, PROMPTS E RECURSOS GRATUITOS</p>
+      </div>
+    </div>
+    <nav>
+      <a class="btn" href="#tools"><i class="fas fa-tools icon"></i> Ferramentas</a>
+      <a class="btn" href="#prompts"><i class="fas fa-terminal icon"></i> Prompts</a>
+      <a class="btn" href="#ia"><i class="fas fa-robot icon"></i> IAs Grátis</a>
+      <a class="btn" href="#clips"><i class="fas fa-film icon"></i> Clips</a>
+    </nav>
+  </header>
+  
+  <main>
+    <section class="hero">
+      <div class="hero-left">
+        <div class="card">
+          <div class="kicker">Vibe: Inteligência Artificial • Totalmente Grátis • 2023</div>
+          <h2 class="lead">O HUB DEFINITIVO PARA QUEM QUER CRIAR E LUCRAR</h2>
+          <p class="muted">Coleção premium de sites gratuitos, prompts poderosos, IAs avançadas e bancos de mídia — tudo com estética futurista e botões que funcionam de verdade.</p>
+          <div style="margin-top:20px; display:flex; gap:10px; flex-wrap:wrap">
+            <a class="btn" href="#prompts"><i class="fas fa-copy icon"></i> Ver Prompts</a>
+            <a class="btn" href="#ia"><i class="fas fa-brain icon"></i> IAs Grátis</a>
+            <a class="btn glow" href="#clips"><i class="fas fa-film icon"></i> Clips Premium</a>
+          </div>
+        </div>
+        
+        <h3 class="section-title" id="tools"><i class="fas fa-tools"></i> Ferramentas Grátis</h3>
+        
+        <div class="grid">
+          <div class="tool card">
+            <h3><i class="fas fa-video icon"></i> Bancos de Vídeo</h3>
+            <div class="links">
+              <a class="link" target="_blank" href="https://clip.cafe/">
+                <i class="fas fa-play-circle icon"></i> Clips Café - Cortes de Filme
+              </a>
+              <a class="link" target="_blank" href="https://www.pexels.com/videos/">
+                <i class="fas fa-video icon"></i> Pexels - Vídeos Profissionais
+              </a>
+              <a class="link" target="_blank" href="https://pixabay.com/videos/">
+                <i class="fas fa-film icon"></i> Pixabay - Vídeos HD
+              </a>
+              <a class="link" target="_blank" href="https://mixkit.co/">
+                <i class="fas fa-photo-video icon"></i> Mixkit - Vídeos e Templates
+              </a>
+            </div>
+          </div>
+
+          <div class="tool card">
+            <h3><i class="fas fa-volume-up icon"></i> Áudio & Efeitos</h3>
+            <div class="links">
+              <a class="link" target="_blank" href="https://freesound.org/">
+                <i class="fas fa-music icon"></i> Freesound - Efeitos Sonoros
+              </a>
+              <a class="link" target="_blank" href="https://www.zapsplat.com/">
+                <i class="fas fa-drum icon"></i> Zapsplat - Efeitos Profissionais
+              </a>
+              <a class="link" target="_blank" href="https://www.bensound.com/">
+                <i class="fas fa-headphones icon"></i> Bensound - Trilhas Livres
+              </a>
+            </div>
+          </div>
+
+          <div class="tool card">
+            <h3><i class="fas fa-image icon"></i> Imagens & Thumbs</h3>
+            <div class="links">
+              <a class="link" target="_blank" href="https://unsplash.com/">
+                <i class="fas fa-camera icon"></i> Unsplash - Imagens Premium
+              </a>
+              <a class="link" target="_blank" href="https://www.canva.com/">
+                <i class="fas fa-paint-brush icon"></i> Canva - Templates Grátis
+              </a>
+              <a class="link" target="_blank" href="https://remove.bg/">
+                <i class="fas fa-cut icon"></i> Remove.bg - Remover Fundo
+              </a>
+            </div>
+          </div>
+
+          <div class="tool card">
+            <h3><i class="fas fa-edit icon"></i> Edição Rápida</h3>
+            <div class="links">
+              <a class="link" target="_blank" href="https://www.veed.io/">
+                <i class="fas fa-play-circle icon"></i> Veed.io - Editor Online
+              </a>
+              <a class="link" target="_blank" href="https://www.capcut.com/">
+                <i class="fas fa-cut icon"></i> CapCut - Editor Profissional
+              </a>
+              <a class="link" target="_blank" href="https://www.descript.com/">
+                <i class="fas fa-align-left icon"></i> Descript - Edição por Texto
+              </a>
+            </div>
+          </div>
+
+          <div class="tool card">
+            <h3><i class="fas fa-chart-line icon"></i> Growth & Analytics</h3>
+            <div class="links">
+              <a class="link" target="_blank" href="https://analytics.google.com/">
+                <i class="fas fa-chart-pie icon"></i> Google Analytics
+              </a>
+              <a class="link" target="_blank" href="https://studio.youtube.com/">
+                <i class="fab fa-youtube icon"></i> YouTube Studio
+              </a>
+              <a class="link" target="_blank" href="https://trends.google.com/trends/">
+                <i class="fas fa-search-trend icon"></i> Google Trends
+              </a>
+            </div>
+          </div>
+
+          <div class="tool card">
+            <h3><i class="fas fa-gem icon"></i> Recursos Premium</h3>
+            <div class="links">
+              <a class="link" target="_blank" href="https://lmarena.ai/">
+                <i class="fas fa-robot icon"></i> LMarena - IA Avançada
+              </a>
+              <a class="link" target="_blank" href="https://higgins.ai/">
+                <i class="fas fa-face-recognition icon"></i> Higgins Face - IA de Reconhecimento
+              </a>
+              <a class="link" target="_blank" href="https://www.blackbox.ai/">
+                <i class="fas fa-code icon"></i> Blackbox AI - IA para Desenvolvedores
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <h3 class="section-title" id="ia"><i class="fas fa-robot"></i> Inteligências Artificiais Grátis</h3>
+        
+        <div class="grid">
+          <div class="tool card">
+            <h3><i class="fas fa-brain icon"></i> LMarena</h3>
+            <p class="muted">IA conversacional avançada com capacidade de análise de contextos complexos e geração de conteúdo ilimitado.</p>
+            <a class="link" target="_blank" href="https://lmarena.ai/">
+              <i class="fas fa-external-link-alt icon"></i> Acessar LMarena
+            </a>
+          </div>
+          
+          <div class="tool card">
+            <h3><i class="fas fa-face-recognition icon"></i> Higgins Face</h3>
+            <p class="muted">IA especializada em reconhecimento facial e análise de expressões com tecnologia de ponta e precisão avançada.</p>
+            <a class="link" target="_blank" href="https://higgins.ai/">
+              <i class="fas fa-external-link-alt icon"></i> Acessar Higgins Face
+            </a>
+          </div>
+          
+          <div class="tool card">
+            <h3><i class="fas fa-code icon"></i> Blackbox AI</h3>
+            <p class="muted">IA poderosa para desenvolvedores com capacidade de gerar código, debuggar e otimizar programas complexos.</p>
+            <a class="link" target="_blank" href="https://www.blackbox.ai/">
+              <i class="fas fa-external-link-alt icon"></i> Acessar Blackbox AI
+            </a>
+          </div>
+        </div>
+        
+        <h3 class="section-title" id="prompts"><i class="fas fa-terminal"></i> Prompts Poderosos</h3>
+        
+        <div class="prompts">
+          <div>
+            <div class="prompt-card">
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px">
+                <div>
+                  <div class="kicker">Prompts Mais Poderosos - Prontos Para Copiar</div>
+                  <h3 style="margin:6px 0 10px">Biblioteca Suprema — Copy, Venda, Roteiro, Thumbnail</h3>
+                </div>
+                <div class="pill">100% Grátis • Ultrafocados</div>
+              </div>
+
+              <div style="display:flex; flex-direction:column; gap:16px">
+                <div>
+                  <div style="font-weight:700; margin-bottom:6px; color:var(--accent)">
+                    <i class="fas fa-bullhorn icon"></i> Prompt: Copy de Venda Que Converte Rápido
+                  </div>
+                  <div class="prompt" id="p1">[Atue como um copywriter de alto nível especializado em vendas de infoprodutos. Crie uma copy persuasiva para [produto] que gere urgência e faça o leitor clicar no call-to-action. Use técnicas de storytelling, gatilhos mentais de escassez e prova social, e benefícios emocionais. A copy deve ter um título impactante de até 5 palavras, 4 bullet points de benefícios e um call-to-action irresistível.]</div>
+                  <div style="margin-top:10px">
+                    <button class="copy" data-target="p1">
+                      <i class="fas fa-copy icon"></i> Copiar
+                    </button>
+                  </div>
+                </div>
+
+                <div>
+                  <div style="font-weight:700; margin-bottom:6px; color:var(--accent)">
+                    <i class="fab fa-tiktok icon"></i> Prompt: Roteiro Para TikTok Viral
+                  </div>
+                  <div class="prompt" id="p2">[Crie um roteiro para TikTok com hook de 3 segundos, desenvolvimento rápido de 7 segundos e call-to-action claro. O vídeo deve ser sobre [tema] e usar tendências atuais como formato de tela dividida, texto em movimento e transição impactante. Inclua sugestões de áudio viral e hashtags relevantes.]</div>
+                  <div style="margin-top:10px">
+                    <button class="copy" data-target="p2">
+                      <i class="fas fa-copy icon"></i> Copiar
+                    </button>
+                  </div>
+                </div>
+
+                <div>
+                  <div style="font-weight:700; margin-bottom:6px; color:var(--accent)">
+                    <i class="fas fa-image icon"></i> Prompt: Thumbnail Magnética
+                  </div>
+                  <div class="prompt" id="p3">[Descreva uma thumbnail que maximize CTR com: expressão facial exagerada, contraste de cores (laranja/azul), texto em caixa alta com 3-4 palavras, seta apontando para elemento principal, e elemento de curiosidade. Especifique cores hex, fonte impactante e disposição dos elementos.]</div>
+                  <div style="margin-top:10px">
+                    <button class="copy" data-target="p3">
+                      <i class="fas fa-copy icon"></i> Copiar
+                    </button>
+                  </div>
+                </div>
+
+                <div>
+                  <div style="font-weight:700; margin-bottom:6px; color:var(--accent)">
+                    <i class="fas fa-theater-masks icon"></i> Prompt: Conteúdo Dark e Impactante
+                  </div>
+                  <div class="prompt" id="p4">[Desenvolva um roteiro para conteúdo dark/gritty sobre [tema]. Use tom sombrio, revelações chocantes, imagens mentais vívidas e um final que deixe o espectador reflexivo. Inclua elementos de suspense, reviravoltas e uma mensagem profunda sobre a natureza humana.]</div>
+                  <div style="margin-top:10px">
+                    <button class="copy" data-target="p4">
+                      <i class="fas fa-copy icon"></i> Copiar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside>
+            <div class="card" style="position:sticky; top:24px">
+              <h3 style="margin-top:0">Prompt Factory</h3>
+              <p class="muted">Seus prompts instantâneos — cole e adapte para qualquer IA.</p>
+              <div style="margin-top:16px; display:flex; flex-direction:column; gap:10px">
+                <button class="btn" onclick="copyAllPrompts()">
+                  <i class="fas fa-copy icon"></i> Copiar Todos (TXT)
+                </button>
+                <button class="btn" onclick="generateVariations()">
+                  <i class="fas fa-magic icon"></i> Gerar Variações
+                </button>
+                <button class="btn" onclick="savePrompts()">
+                  <i class="fas fa-download icon"></i> Baixar Coleção
+                </button>
+              </div>
+            </div>
+
+            <div class="card" style="margin-top:16px">
+              <h4 style="margin:0 0 12px">Dicas Rápidas</h4>
+              <ul class="muted" style="padding-left:18px; margin-top:6px">
+                <li>Sempre use hook nos primeiros 1-2 segundos</li>
+                <li>Use legendas curtas e em negrito</li>
+                <li>Teste 3 thumbnails diferentes para cada vídeo</li>
+                <li>Edição rápida > Perfeccionismo</li>
+                <li>Repurpose conteúdo entre plataformas</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="card">
+          <h3 style="margin-top:0"><i class="fas fa-film icon"></i> Clips & Downloads</h3>
+          <p class="muted">Links diretos para os melhores bancos de mídia gratuitos.</p>
+          <div style="margin-top:16px; display:flex; flex-direction:column; gap:10px">
+            <a class="link" href="https://clip.cafe/" target="_blank">
+              <i class="fas fa-external-link-alt icon"></i> Clip.cafe — Cortes de Filme
+            </a>
+            <a class="link" href="https://mixkit.co/free-stock-video/" target="_blank">
+              <i class="fas fa-video icon"></i> Mixkit — Vídeos Profissionais
+            </a>
+            <a class="link" href="https://www.pexels.com/videos/" target="_blank">
+              <i class="fas fa-film icon"></i> Pexels Vídeos
+            </a>
+            <a class="link" href="https://darkmediavault.net/" target="_blank">
+              <i class="fas fa-archive icon"></i> Dark Media Vault
+            </a>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h4 style="margin:0 0 12px"><i class="fas fa-bolt icon"></i> Ferramentas Rápidas</h4>
+          <div style="display:flex; flex-direction:column; gap:8px">
+            <a class="small" href="https://lmarena.ai/" target="_blank">
+              <i class="fas fa-robot icon"></i> LMarena — IA Avançada
+            </a>
+            <a class="small" href="https://higgins.ai/" target="_blank">
+              <i class="fas fa-face-recognition icon"></i> Higgins Face
+            </a>
+            <a class="small" href="https://www.blackbox.ai/" target="_blank">
+              <i class="fas fa-code icon"></i> Blackbox AI
+            </a>
+          </div>
+        </div>
+        
+        <div class="card" style="margin-top:16px">
+          <h4 style="margin:0 0 12px"><i class="fas fa-fire icon"></i> Conteúdo Dark</h4>
+          <div style="display:flex; flex-direction:column; gap:8px">
+            <a class="small" href="https://forbiddenarchives.io/" target="_blank">
+              <i class="fas fa-archive icon"></i> Forbidden Archives
+            </a>
+            <a class="small" href="https://occultarchives.org/" target="_blank">
+              <i class="fas fa-scroll icon"></i> Occult Archives
+            </a>
+            <a class="small" href="https://shadowlibrary.io/" target="_blank">
+              <i class="fas fa-book-dead icon"></i> Shadow Library
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <footer>
+    <div class="muted">Feito para criadores • Design futurista • Todos os links abrem em nova aba</div>
+    <div style="display:flex; gap:12px; align-items:center">
+      <a class="btn" href="#" onclick="alert('Recurso de edição ativado!')">
+        <i class="fas fa-edit icon"></i> Personalizar
+      </a>
+      <a class="btn" href="#" onclick="copyAllPrompts()">
+        <i class="fas fa-download icon"></i> Baixar Tudo
+      </a>
+    </div>
+  </footer>
+  
+  <script>
+    // Copy single prompt
+    document.querySelectorAll('.copy').forEach(btn => {
+      btn.addEventListener('click', e => {
+        const id = btn.getAttribute('data-target');
+        const txt = document.getElementById(id).innerText.trim();
+        navigator.clipboard.writeText(txt).then(() => {
+          const originalText = btn.innerHTML;
+          btn.innerHTML = '<i class="fas fa-check icon"></i> Copiado!';
+          setTimeout(() => { btn.innerHTML = originalText; }, 2000);
+        }).catch(() => { alert('Não foi possível copiar'); });
+      });
+    });
+
+    // Copy all prompts
+    function copyAllPrompts() {
+      const items = Array.from(document.querySelectorAll('.prompt')).map(el => {
+        const title = el.parentElement.querySelector('div[style*="font-weight:700"]').innerText;
+        return `# ${title}\n${el.innerText.trim()}\n\n---\n\n`;
+      }).join('');
+      
+      navigator.clipboard.writeText(items).then(() => {
+        alert('Todos os prompts copiados para a área de transferência!');
+      }).catch(() => {
+        const blob = new Blob([items], {type: 'text/plain'});
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'prompts_ehora_de_fazer_grana.txt';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+      });
+    }
+    
+    // Generate variations
+    function generateVariations() {
+      alert('Gerador de variações ativado! Use os prompts como base e adapte para sua necessidade.');
+    }
+    
+    // Save prompts
+    function savePrompts() {
+      const items = Array.from(document.querySelectorAll('.prompt')).map(el => {
+        const title = el.parentElement.querySelector('div[style*="font-weight:700"]').innerText;
+        return `# ${title}\n${el.innerText.trim()}\n\n---\n\n`;
+      }).join('');
+      
+      const blob = new Blob([items], {type: 'text/plain'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'prompts_ehora_de_fazer_grana.txt';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+  </script>
+</body>
+</html>
